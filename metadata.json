@@ -1,0 +1,7 @@
+{
+  "name": " GRH-estoque",
+  "description": "Controle de estoque e entregas de fardamento.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
